@@ -9,7 +9,7 @@ const ThreatsPage = ({  searchParams }: PageProps<"/threats">) => {
         <div className="space-y-6">
             <PageHeader 
                title="Threats"
-               description="Every entry in the CSA KEV catalog" 
+               description="Every entry in the CISA KEV catalog" 
             />
          { /* searchParams change on every request, so this part streams in */ }   
         
